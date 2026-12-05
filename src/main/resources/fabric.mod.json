@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "multimega",
+  "version": "${version}",
+  "name": "MultiMega",
+  "description": "Allows multiple Pokemon to Mega Evolve in one battle, including several in the same turn in doubles/triples. Addon for Cobblemon + Mega Showdown.",
+  "authors": [
+    "FishyuMC"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "multimega.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "cobblemon": ">=1.8.0",
+    "mega_showdown": "*"
+  },
+  "icon": "assets/multimega/icon.png"
+}
