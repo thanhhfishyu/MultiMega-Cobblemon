@@ -4,6 +4,8 @@
   <b>English</b> · <a href="#tiếng-việt">Tiếng Việt</a>
 </p>
 
+Now available on CurseForge! https://www.curseforge.com/minecraft/mc-mods/multimega-cobblemon
+
 # MultiMega
 
 An addon for **Cobblemon** + **Mega Showdown** that removes the "one Mega Evolution per battle" rule.
