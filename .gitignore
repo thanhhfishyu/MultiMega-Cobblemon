@@ -1,0 +1,8 @@
+# Gradle and IDE output (the release jar at the repo root stays tracked)
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+.vscode/
