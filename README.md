@@ -64,6 +64,22 @@ multiMegaLimit: 6,
 datapack containing a file at the same path with your own value, put it in
 `<world>/datapacks/` (or `<server>/world/datapacks/`) and run `/reload`.
 
+The datapack's file replaces the whole script, so copy all of `actions.js` from the jar (open the jar as
+a zip) and change only the number. A file with just the `multiMegaLimit` line would remove the Mega
+logic. The datapack looks like this:
+
+```
+multimega-limit/
+├── pack.mcmeta
+└── data/multimega/mega_showdown/showdown/scripts/actions.js
+```
+
+with this `pack.mcmeta` (48 is the data pack format for Minecraft 1.21.1):
+
+```json
+{ "pack": { "pack_format": 48, "description": "MultiMega limit" } }
+```
+
 > **Important:** in that file use only `/* ... */` comments. Mega Showdown joins the script into a
 > single line when loading it, so a `//` comment breaks the whole file.
 
@@ -150,6 +166,22 @@ multiMegaLimit: 6,
 ở đúng đường dẫn trên với số bạn muốn, bỏ vào `<world>/datapacks/` (hoặc `<server>/world/datapacks/`)
 rồi gõ `/reload`.
 
+File trong datapack sẽ thay cả script, nên hãy chép nguyên `actions.js` từ jar ra (mở jar như file zip)
+rồi chỉ sửa con số. Nếu file chỉ có mỗi dòng `multiMegaLimit` thì phần xử lý Mega sẽ mất. Datapack
+trông như sau:
+
+```
+multimega-limit/
+├── pack.mcmeta
+└── data/multimega/mega_showdown/showdown/scripts/actions.js
+```
+
+với `pack.mcmeta` như sau (48 là định dạng data pack của Minecraft 1.21.1):
+
+```json
+{ "pack": { "pack_format": 48, "description": "MultiMega limit" } }
+```
+
 > **Lưu ý:** trong file đó chỉ dùng comment kiểu `/* ... */`. Mega Showdown gộp script thành một dòng
 > khi nạp, nên comment `//` sẽ làm hỏng cả file.
 
@@ -166,6 +198,14 @@ rồi gõ `/reload`.
 - Dùng chính bộ nạp script Showdown của Mega Showdown; chỉ đổi luật Mega, không đụng tới Z-Move,
   Dynamax hay Tera.
 - Chưa thấy xung đột với các mod khác trong Cobbleverse.
+
+## Tự build từ mã nguồn
+
+```
+gradle build
+```
+
+File jar nằm trong `build/libs/`.
 
 ## Giấy phép
 
